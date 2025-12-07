@@ -1,7 +1,7 @@
 [package]
 name = "fishfight"
 version = "0.3.0"
-authors = ["Fedor Logachev <not.fl3@gmail.com>"]
+authors = ["Virus Payal <fortnitesexo@gmail.com>"]
 edition = "2018"
 
 [profile.dev.package."*"]
@@ -14,7 +14,7 @@ macroquad-profiler = "0.1"
 
 ff-particles = { version = "0.1", features = ["serde"] }
 
-fishsticks = { version = "0.2.0", features = ["bundled-sdl2"] }
+fishsticks = { version = "0.2.0" }
 
 stunclient = { git = "https://github.com/not-fl3/rust-stunclient", default-features = false }
 

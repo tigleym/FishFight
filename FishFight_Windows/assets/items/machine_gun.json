@@ -1,0 +1,79 @@
+{
+  "id": "machine_gun",
+  "sprite": {
+    "texture": "machine_gun"
+  },
+  "type": "weapon",
+  "cooldown": 0.15,
+  "attack_duration": 0.1,
+  "recoil": 125.0,
+  "uses": 24,
+  "mount_offset": {
+    "x": -16,
+    "y": -4
+  },
+  "effect_offset": {
+    "x": 64,
+    "y": 4
+  },
+  "sound_effect": "shoot",
+  "particles": [
+    {
+      "particle_effect": "machine_gun_muzzle_smoke",
+      "delay": 0.2,
+      "interval": 0.05,
+      "emissions": 5
+    },
+    {
+      "particle_effect": "machine_gun_firing_smoke",
+      "emissions": 1
+    }
+  ],
+  "effect": [
+    {
+      "type": "projectile",
+      "range": 512.0,
+      "speed": 8.0,
+      "spread": 5.0,
+      "projectile": {
+        "type": "sprite",
+        "sprite": {
+          "texture": "machine_gun_bullet",
+          "size": {
+            "x": 30,
+            "y": 4
+          },
+          "offset": {
+            "x": -15,
+            "y": -2
+          }
+        },
+        "is_rotated": true
+      }
+    }
+  ],
+  "collider_size": {
+    "x": 68,
+    "y": 24
+  },
+  "animation": {
+    "texture": "machine_gun",
+    "animations": [
+      {
+        "id": "idle",
+        "row": 0,
+        "frames": 1,
+        "fps": 1,
+        "is_looping": true
+      },
+      {
+        "id": "attack",
+        "row": 1,
+        "frames": 1,
+        "fps": 8,
+        "is_looping": true
+      }
+    ]
+  },
+  "is_network_ready": false
+}

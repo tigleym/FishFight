@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pescy",
+    "name": "Pescy",
+    "texture": "player_pescy"
+  },
+  {
+    "id": "sharky",
+    "name": "Sharky",
+    "texture": "player_sharky"
+  },
+  {
+    "id": "fishy",
+    "name": "Fishy",
+    "texture": "player_fishy"
+  },
+  {
+    "id": "orcy",
+    "name": "Orcy",
+    "texture": "player_orcy"
+  }
+]

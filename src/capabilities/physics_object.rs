@@ -1,5 +1,5 @@
 use macroquad::{
-    experimental::scene::{CapabilityTrait, HandleUntyped, NodeWith},
+    experimental::scene::{HandleUntyped, NodeWith},
     math::Rect,
 };
 
@@ -38,3 +38,4 @@ impl PhysicsObjectTrait for NodeWith<PhysicsObject> {
         (self.capability.set_speed_y)(self.node, speed)
     }
 }
+
